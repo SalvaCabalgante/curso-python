@@ -1,0 +1,4 @@
+cat << 'EOF' > .gitignore
+*.db
+__pycache__/
+EOF
